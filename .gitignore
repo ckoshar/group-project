@@ -1,0 +1,14 @@
+# Secrets - never push these to GitHub
+config.json
+gmail_password.txt
+
+# Generated data
+cache/
+Trips/
+price_history.csv
+watch_list.csv
+watch_log.txt
+__pycache__/
+.DS_Store
+_old_version/
+.ipynb_checkpoints/
