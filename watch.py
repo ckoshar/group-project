@@ -122,7 +122,8 @@ for index, trip in watch_list.iterrows():
     same_hotel_price = None
     for hotel in hotels.get('properties', []):
         price = hotel.get('rate_per_night', {}).get('extracted_lowest')
-        if price is None:
+        # Same rule as Task 3: skip vacation rentals and hostels
+        if price is None or hotel.get('type') != 'hotel' or 'hostel' in hotel.get('name', '').lower():
             continue
         hotel_prices.append(price)
         if hotel.get('name') == trip['hotel_name']:

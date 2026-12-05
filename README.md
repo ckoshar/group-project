@@ -67,7 +67,12 @@ These came from checking the SerpApi docs and testing:
   single PDF field doesn't wrap text.
 - **`watch.py` never shows pop-ups**, because it runs unattended. It prints to `watch_log.txt`.
 
-**Check on the first live run.** Google Flights may return the price per person instead of the
-total for all travelers. Search once with 2 travelers and compare the price to Google Flights.
-If it's per person, remove the `/ travelers` in Task 3 (Step 8e) and Task 5 (Step 7), and multiply
-`flight_total` by travelers in `watch.py`.
+- **Google Flights prices are the total for all travelers.** Checked on the first live run: one
+  adult DEN to LAX was $118 and two adults were $236. Task 3 divides by travelers to get the
+  per-person price.
+- **Destinations stay in Google's order.** Explore lists the best matches for the trip type first.
+  Sorting by price (the original Step 9b) let cheap cities that don't fit the trip type win.
+- **Vacation rentals and hostels are skipped** in Task 3. A rental with 8 reviews and a 5.0 rating
+  isn't a fair comparison with hotels.
+- **Hotel searches are cached by destination, not airport,** because two destinations can share an
+  airport (Miami and Fort Lauderdale both use MIA).
