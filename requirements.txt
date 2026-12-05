@@ -1,0 +1,11 @@
+# Use the course environment for analyticskit and its GUI dependencies.
+ipykernel
+requests
+pandas
+numpy
+matplotlib
+statsmodels
+openpyxl
+Pillow
+pypdf
+fonttools

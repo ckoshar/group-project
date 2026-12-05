@@ -1,14 +1,28 @@
 # Secrets - never push these to GitHub
 config.json
 gmail_password.txt
+.env
+.env.*
 
 # Generated data
+.tripfinder-backups/
+*.bak
 cache/
 Trips/
+Trip Plan.xlsx
+Trip Plan.pdf
+email_body.txt
 price_history.csv
+price_history_v2.csv
+price_history.lock
 watch_list.csv
+watch_list_v2.csv
+watch_list.lock
 watch_log.txt
 __pycache__/
 .DS_Store
 _old_version/
 .ipynb_checkpoints/
+/test.ipynb
+*.scratch.ipynb
+.venv/
